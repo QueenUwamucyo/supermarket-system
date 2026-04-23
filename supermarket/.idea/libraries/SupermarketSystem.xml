@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="SupermarketSystem">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/SupermarketSystem.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
